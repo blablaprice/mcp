@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.blablaprice/blablaprice",
+  "description": "Post a request, get and compare sellers' offers; sellers answer requests. 28 countries.",
+  "title": "BlaBlaPrice",
+  "version": "1.0.0",
+  "websiteUrl": "https://blablaprice.com/site/mcp",
+  "icons": [
+    {
+      "src": "https://blablaprice.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://blablaprice.com/api/mcp"
+    }
+  ]
+}
