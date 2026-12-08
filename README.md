@@ -25,6 +25,8 @@ This repository documents the **remote MCP server** that lets a buyer's or a sel
 }
 ```
 
+**Gemini CLI:** `gemini extensions install https://github.com/blablaprice/mcp`
+
 **n8n:** MCP Client Tool with an agent key.
 
 ## Tools
