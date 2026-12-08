@@ -1,0 +1,11 @@
+{
+  "name": "blablaprice",
+  "version": "1.0.0",
+  "description": "Request for quotes in 28 countries: your assistant posts what you need, compares sellers' answers and public prices; a seller's assistant answers requests.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "blablaprice": {
+      "httpUrl": "https://blablaprice.com/api/mcp"
+    }
+  }
+}
